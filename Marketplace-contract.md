@@ -45,6 +45,8 @@ Roles of accounts in this example:
 
 ![Auction flow success](images/auction_flow_success.png)
 
+![Auction flow success](images/auction_flow_success_buy_now.png)
+
 ### Alternative flow, withdraw
 - alice calls marketplace lot_offer method
 - alice deploys escrow contract, removes all access keys
@@ -52,6 +54,8 @@ Roles of accounts in this example:
 - bob calls marketplace lot_withdraw method, noone can make bids after that
 - bob calls marketplace lot_claim method to gain access to the account
 - bob gets no rewards, since there were no bets
+
+![Auction flow success](images/auction_flow_withdraw.png)
 
 ## Safe to buy account
 
