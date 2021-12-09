@@ -43,6 +43,8 @@ Roles of accounts in this example:
 - bob views marketplace profile_get to check amount of available rewards
 - bob calls marketplace profile_rewards_claim method to gain rewards buyer paid
 
+![Auction flow success](/images/auction_flow_success.png)
+
 ### Alternative flow, withdraw
 - alice calls marketplace lot_offer method
 - alice deploys escrow contract, removes all access keys
