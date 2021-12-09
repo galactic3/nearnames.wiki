@@ -1,5 +1,3 @@
-# Auction Flow
-
 This document describes lifecycle of a lot in NameHub auction.
 
 ## Glossary
