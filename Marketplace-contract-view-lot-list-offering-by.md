@@ -2,8 +2,8 @@ List lots that specified profile is offering
 
 Params:
 
-    caller: NONE, view method
-    profile_id: profile that is offering lots to be shown
+- caller: NONE, view method
+- profile_id: profile that is offering lots to be shown
 
 Example:
 
