@@ -68,35 +68,7 @@ Auction ends by reaching any of the following conditions:
 
 ### Lot list offering by
 
-List lots that specified profile is offering
-
-Params:
-- caller: NONE, view method
-- profile_id: profile that is offering lots to be shown
-
-Example:
-```
-% near view test_name_hub.testnet lot_list_offering_by '{
-  "profile_id":"bob.test_name_hub.testnet"
-}'
-View call: test_name_hub.testnet.lot_list_offering_by({"profile_id":"bob.test_name_hub.testnet"})
-[
-  {
-    lot_id: 'alice.test_name_hub.testnet',
-    seller_id: 'bob.test_name_hub.testnet',
-    last_bidder_id: null,
-    reserve_price: '0',
-    buy_now_price: '4000000000000000000000000',
-    start_timestamp: '1638805831650126150',
-    finish_timestamp: '1639805831650126150',
-    last_bid_amount: null,
-    next_bid_amount: '0',
-    is_active: true,
-    is_withdrawn: false,
-    status: 'OnSale'
-  }
-]
-```
+[Marketplace contract view lot list offering by](./Marketplace-contract-view-lot-list-offering-by)
 
 ### Lot list bidding by
 
