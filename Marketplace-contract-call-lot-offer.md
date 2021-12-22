@@ -1,5 +1,3 @@
-### Lot offer
-
 Places account as a lot to the auction
 
 Parameters:
