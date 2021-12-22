@@ -150,63 +150,8 @@ Account bob.test_name_hub.testnet
 ```
 
 ### Lot withdraw
-Withdraws lot from auction, to make it available for lot seller to claim
 
-Preconditions:
-- lot has no bids
-
-Params:
-- caller: seller account
-- lot_id: lot to withdraw account name
-
-Example:
-```
-% near call --accountId bob.test_name_hub.testnet test_name_hub.testnet lot_withdraw '{
-  "lot_id":"alice.test_name_hub.testnet"
-}'
-Scheduling a call: test_name_hub.testnet.lot_withdraw({"lot_id":"alice.test_name_hub.testnet"})
-Doing account.functionCall()
-Transaction Id 4QYDfXMLPKnAJuhXZj5PYZGc3vS33D4mhkiawsgt6JPY
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/4QYDfXMLPKnAJuhXZj5PYZGc3vS33D4mhkiawsgt6JPY
-true
-```
-
-Checking state:
-```
-% near view test_name_hub.testnet lot_list '{
-}'
-View call: test_name_hub.testnet.lot_list({})
-[
-  {
-    lot_id: 'alice.test_name_hub.testnet',
-    seller_id: 'bob.test_name_hub.testnet',
-    last_bidder_id: null,
-    reserve_price: '0',
-    buy_now_price: '4000000000000000000000000',
-    start_timestamp: '1638807940953605428',
-    finish_timestamp: '1639807940953605428',
-    last_bid_amount: null,
-    next_bid_amount: null,
-    is_active: false,
-    is_withdrawn: true,
-    status: 'Withdrawn'
-  }
-]                 
-```
-
-Then account is being claimed, no rewards given to seller, because no bids.
-
-Checking rewards:
-```
-$ near view test_name_hub.testnet profile_get '{ "profile_id": "bob.test_name_hub.testnet" }'
-View call: test_name_hub.testnet.profile_get({ "profile_id": "bob.test_name_hub.testnet" })
-{
-  profile_id: 'bob.test_name_hub.testnet',
-  rewards_available: '0',
-  rewards_claimed: '0'
-}
-```
+[Marketplace contract call lot withdraw](./Marketplace-contract-call-lot-withdraw)
 
 ### Lot bid list
 
