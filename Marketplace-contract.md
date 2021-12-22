@@ -109,45 +109,7 @@ View call: test_name_hub.testnet.profile_get({ "profile_id": "bob.test_name_hub.
 
 ### Profile rewards claim
 
-Claim all available rewards
-
-Params:
-- caller: profile that wants to claim rewards
-
-Example:
-```
-% near state bob.test_name_hub.testnet
-Account bob.test_name_hub.testnet
-{
-  amount: '13993988304537379199999999',
-  locked: '0',
-  code_hash: '11111111111111111111111111111111',
-  storage_usage: 182,
-  storage_paid_at: 0,
-  block_height: 74040918,
-  block_hash: 'FgbGbynFP35Je1ajRpSZEhk6J88BQG5i4zY1QPMnH8MA',
-  formattedAmount: '13.993988304537379199999999'
-}
-% near call test_name_hub.testnet profile_rewards_claim '{}' --accountId bob.test_name_hub.testnet --gas 120000000000000
-Scheduling a call: test_name_hub.testnet.profile_rewards_claim({})
-Doing account.functionCall()
-Transaction Id Hb4hL4no2KwidL734Xx3gaTAFwqsJ9nxz8hfzcwRWAXg
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/Hb4hL4no2KwidL734Xx3gaTAFwqsJ9nxz8hfzcwRWAXg
-true
-% near state bob.test_name_hub.testnet
-Account bob.test_name_hub.testnet
-{
-  amount: '17992544648045521799999999',
-  locked: '0',
-  code_hash: '11111111111111111111111111111111',
-  storage_usage: 182,
-  storage_paid_at: 0,
-  block_height: 74040983,
-  block_hash: '7BoqSS3zLzAyrKyEEeQ3rWeyonuUqRReYA6qMzBfvrDY',
-  formattedAmount: '17.992544648045521799999999'
-}
-```
+[Marketplace contract call profile rewards claim](./Marketplace-cotnract-call-profile-rewards-claim)
 
 ### Lot withdraw
 
