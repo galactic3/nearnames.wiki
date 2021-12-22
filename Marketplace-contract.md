@@ -56,48 +56,19 @@ Auction ends by reaching any of the following conditions:
 1. time_now > lot_offer call time + auction duration
 2. there exists a bid with amount >= buy_now price
 
-## API
-
-### Lot offer
-
-[Marketplace contract call lot offer](./Marketplace-contract-call-lot-offer)
-
-### Lot list
-
-[Marketplace contract view lot list](./Marketplace-contract-view-lot-list)
-
-### Lot list offering by
-
-[Marketplace contract view lot list offering by](./Marketplace-contract-view-lot-list-offering-by)
-
-### Lot list bidding by
-
-[Marketplace contract view lot list bidding by](./Marketplace-contract-view-lot-list-bidding-by)
-
-### Safe account configuration
+## Lock contract deploy and verification
 
 [Lock contract deploy and verification](./Lock-contract-deploy-and-verification)
 
-### Lot bid
+## API
 
-[Marketplace contract call lot bid](./Marketplace-contract-call-lot-bid)
-
-### Lot claim
-
-[Marketplace contract call lot claim](./Marketplace-contract-call-lot-claim)
-
-### Profile get
-
-[Marketplace contract view profile get](./Marketplace-contract-view-profile-get)
-
-### Profile rewards claim
-
-[Marketplace contract call profile rewards claim](./Marketplace-contract-call-profile-rewards-claim)
-
-### Lot withdraw
-
-[Marketplace contract call lot withdraw](./Marketplace-contract-call-lot-withdraw)
-
-### Lot bid list
-
-[Marketplace contract view lot bid list](./Marketplace-contract-view-lot-bid-list)
+- [call lot offer](./Marketplace-contract-call-lot-offer)
+- [view lot list](./Marketplace-contract-view-lot-list)
+- [view lot list offering by](./Marketplace-contract-view-lot-list-offering-by)
+- [view lot list bidding by](./Marketplace-contract-view-lot-list-bidding-by)
+- [call lot bid](./Marketplace-contract-call-lot-bid)
+- [call lot claim](./Marketplace-contract-call-lot-claim)
+- [view profile get](./Marketplace-contract-view-profile-get)
+- [call profile rewards claim](./Marketplace-contract-call-profile-rewards-claim)
+- [call lot withdraw](./Marketplace-contract-call-lot-withdraw)
+- [view lot bid list](./Marketplace-contract-view-lot-bid-list)
