@@ -40,3 +40,17 @@ View call: dev_alex_name_hub.testnet.lot_list({})
   }
 ]
 ```
+
+Then account is being claimed, no rewards given to seller, because no bids.
+
+Checking rewards:
+
+```
+near view dev_alex_name_hub.testnet profile_get '{ "profile_id": "bob_z.testnet" }'
+View call: dev_alex_name_hub.testnet.profile_get({ "profile_id": "bob_z.testnet" })
+{
+  profile_id: 'bob_z.testnet',
+  rewards_available: '3600000000000000000000000',
+  rewards_claimed: '0'
+}
+```
