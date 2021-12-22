@@ -1,3 +1,12 @@
+Before deploy - build first:
+
+$ ./build.sh
+
+Test:
+
+$ ./test.sh
+
+Then deploy
 ```
 % near deploy --wasmFile res/marketplace.wasm --accountId dev_alex_name_hub.testnet
 Starting deployment. Account id: dev_alex_name_hub.testnet, node: https://rpc.testnet.near.org, helper: https://helper.testnet.near.org, file: res/marketplace.wasm
