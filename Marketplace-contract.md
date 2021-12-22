@@ -84,37 +84,7 @@ Auction ends by reaching any of the following conditions:
 
 ### Lot claim
 
-Transfers control over the lot to the buyer, removes lot from lots list
-
-Params:
-- caller: buyer account
-- public_key
-
-Example:
-```
-% near keys alice.test_name_hub.testnet
-Keys for account alice.test_name_hub.testnet
-[
-]
-% near call --accountId carol.test_name_hub.testnet test_name_hub.testnet lot_claim --gas 120000000000000 '{
-  "lot_id":"alice.test_name_hub.testnet", 
-  "public_key": "ed25519:9a1QDr6PNoWRgLqHpVdPrE9mEEjvGhuTapHAFBgfNUYU"
-}'
-Scheduling a call: test_name_hub.testnet.lot_claim({"lot_id":"alice.test_name_hub.testnet", "public_key": "ed25519:9a1QDr6PNoWRgLqHpVdPrE9mEEjvGhuTapHAFBgfNUYU"})
-Doing account.functionCall()
-Transaction Id GnNszwVY3Jo26LJu6RfFLrUm1zuWHbDinKM3862DUBCo
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/GnNszwVY3Jo26LJu6RfFLrUm1zuWHbDinKM3862DUBCo
-true
-% near keys alice.test_name_hub.testnet
-Keys for account alice.test_name_hub.testnet
-[
-  {
-    public_key: 'ed25519:9a1QDr6PNoWRgLqHpVdPrE9mEEjvGhuTapHAFBgfNUYU',
-    access_key: { nonce: 74041463000000, permission: 'FullAccess' }
-  },
-]
-```
+[Marketplace contract call lot claim](./Marketplace-contract-call-lot-claim)
 
 ### Profile get
 
