@@ -88,6 +88,7 @@ Auction ends by reaching any of the following conditions:
 
 ### Profile get
 
+[Marketplace contract view profile get](./Marketplace-contract-view-profile-get)
 
 ### Profile rewards claim
 
