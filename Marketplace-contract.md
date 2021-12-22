@@ -60,61 +60,11 @@ Auction ends by reaching any of the following conditions:
 
 ### Lot offer
 
-Places account as a lot to the auction
-
-Parameters:
-- caller - lot account
-- seller_id - seller account name
-- reserve_price - minimal allowed bid amount in yoctonear
-- buy_now price - minimal bid amount that instantly ends the auction
-- duration - duration of the auction in nanoseconds
-
-Example:
-```
-% near call --accountId alice.test_name_hub.testnet test_name_hub.testnet lot_offer '{
-  "seller_id":"bob.test_name_hub.testnet",
-  "reserve_price": "0",
-  "buy_now_price": "4000000000000000000000000",
-  "duration": "1000000000000000"
-}'
-Scheduling a call: test_name_hub.testnet.lot_offer({"seller_id":"bob.test_name_hub.testnet", "reserve_price": "0", "buy_now_price": "4000000000000000000000000", "duration": "1000000000000000"})
-Doing account.functionCall()
-Transaction Id Czcmf8TM9yu2u2K97wjG8Cv5gM1R5sh3Hir5rFbMv4op
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/Czcmf8TM9yu2u2K97wjG8Cv5gM1R5sh3Hir5rFbMv4op
-true
-```
+[./Marketplace-contract-call-lot-offer]
 
 ### Lot list
 
-List all lots
-TODO: implement pagination
-
-Params: NONE, view method
-
-Example:
-```
-% near view test_name_hub.testnet lot_list '{
-
-}'
-View call: test_name_hub.testnet.lot_list({})
-[
-  {
-    lot_id: 'alice.test_name_hub.testnet',
-    seller_id: 'bob.test_name_hub.testnet',
-    last_bidder_id: null,
-    reserve_price: '0',
-    buy_now_price: '4000000000000000000000000',
-    start_timestamp: '1638805831650126150',
-    finish_timestamp: '1639805831650126150',
-    last_bid_amount: null,
-    next_bid_amount: '0',
-    is_active: true,
-    is_withdrawn: false,
-    status: 'OnSale'
-  }
-]
-```
+[./Marketplace-contract-view-lot-list]
 
 ### Lot list offering by
 
