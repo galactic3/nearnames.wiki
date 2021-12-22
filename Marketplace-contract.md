@@ -1,24 +1,6 @@
 ## Preparations
 
-Building
-```
-$ ./build.sh
-```
-
-Testing:
-```
-$ ./test.sh
-```
-
-Deploying:
-```
-$ near deploy --wasmFile res/marketplace.wasm --accountId test_name_hub.testnet
-Starting deployment. Account id: test_name_hub.testnet, node: https://rpc.testnet.near.org, helper: https://helper.testnet.near.org, file: res/marketplace.wasm
-Transaction Id 4KNr5br2jECw5qqLLpzQYv3jYCBKYbTZL9FxWiTSo7GJ
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/4KNr5br2jECw5qqLLpzQYv3jYCBKYbTZL9FxWiTSo7GJ
-Done deploying to test_name_hub.testnet
-```
+Build, deploy and init can be found in ![Marketplace contract deploy](marketplace contract deploy.md)
 
 ## Lot lifecycle
 
