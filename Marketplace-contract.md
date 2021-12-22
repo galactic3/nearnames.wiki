@@ -1,6 +1,6 @@
 ## Preparations
 
-Build, deploy and init can be found in ![Marketplace contract deploy](marketplace contract deploy.md)
+Build, deploy and init can be found in [Marketplace contract deploy](./Marketplace-contract-deploy)
 
 ## Lot lifecycle
 
