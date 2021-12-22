@@ -18,3 +18,25 @@ To see the transaction in the transaction explorer, please open this url in your
 https://explorer.testnet.near.org/transactions/H27EdPFm9jyZrYKr8q8pXqVSVLLMoNESsPirBDaAH9jy
 true
 ```
+
+Checking state:
+```
+% near view dev_alex_name_hub.testnet lot_list '{}'
+View call: dev_alex_name_hub.testnet.lot_list({})
+[
+  {
+    lot_id: 'alice_lot.testnet',
+    seller_id: 'bob_z.testnet',
+    last_bidder_id: null,
+    reserve_price: '500000000000000000000000',
+    buy_now_price: '4000000000000000000000000',
+    start_timestamp: '1640212244054931968',
+    finish_timestamp: '1641212244054931968',
+    last_bid_amount: null,
+    next_bid_amount: null,
+    is_active: false,
+    is_withdrawn: true,
+    status: 'Withdrawn'
+  }
+]
+```
