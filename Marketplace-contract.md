@@ -88,24 +88,6 @@ Auction ends by reaching any of the following conditions:
 
 ### Profile get
 
-Check info about profile
-
-Params:
-- caller: NONE, view method
-- profile_id: account name to view info about
-
-Example:
-```
-% near view test_name_hub.testnet profile_get '{ 
-  "profile_id": "bob.test_name_hub.testnet" 
-}'
-View call: test_name_hub.testnet.profile_get({ "profile_id": "bob.test_name_hub.testnet" })
-{
-  profile_id: 'bob.test_name_hub.testnet',
-  rewards_available: '4000000000000000000000000',
-  rewards_claimed: '0'
-}
-```
 
 ### Profile rewards claim
 
@@ -117,28 +99,4 @@ View call: test_name_hub.testnet.profile_get({ "profile_id": "bob.test_name_hub.
 
 ### Lot bid list
 
-Lists bids for specified lot
-
-Params:
-- caller: NONE, it's a view call
-- lot_id: lot_id to view info about
-
-Example:
-```
-% near view test_name_hub.testnet lot_bid_list '{
-  "lot_id": "alice.test_name_hub.testnet"
-}'
-View call: test_name_hub.testnet.lot_bid_list({"lot_id": "alice.test_name_hub.testnet"})
-[
-  {
-    bidder_id: 'carol.test_name_hub.testnet',
-    amount: '500000000000000000000000',
-    timestamp: '1638806096690158911'
-  },
-  {
-    bidder_id: 'dan.test_name_hub.testnet',
-    amount: '1300000000000000000000000',
-    timestamp: '1638806186425014512'
-  }
-]
-```
+[Marketplace contract view lot bid list](./Marketplace-contract-view-lot-bid-list)
