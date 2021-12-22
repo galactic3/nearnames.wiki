@@ -91,7 +91,7 @@ Auction ends by reaching any of the following conditions:
 
 ### Profile rewards claim
 
-[Marketplace contract call profile rewards claim](./Marketplace-cotnract-call-profile-rewards-claim)
+[Marketplace contract call profile rewards claim](./Marketplace-contract-call-profile-rewards-claim)
 
 ### Lot withdraw
 
