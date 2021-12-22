@@ -80,24 +80,7 @@ Auction ends by reaching any of the following conditions:
 
 ### Lot bid
 
-Registers a bid in parketplace
-Params:
-- caller: bidder account
-- lot_id: lot account name
-- deposit: amount of the bid
-
-Example:
-```
-% near call --accountId carol.test_name_hub.testnet test_name_hub.testnet lot_bid --deposit 0.5 '{
-  "lot_id":"alice.test_name_hub.testnet"
-}'
-Scheduling a call: test_name_hub.testnet.lot_bid({"lot_id":"alice.test_name_hub.testnet"}) with attached 0.5 NEAR
-Doing account.functionCall()
-Transaction Id Gs78GjHGgRKDe9FdcvXM7n5xZoZqTFpHGtX65n1AUCte
-To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/Gs78GjHGgRKDe9FdcvXM7n5xZoZqTFpHGtX65n1AUCte
-true
-```
+[Marketplace contract call lot bid](./Marketplace-contract-call-lot-bid)
 
 ### Lot claim
 
