@@ -60,11 +60,11 @@ Auction ends by reaching any of the following conditions:
 
 ### Lot offer
 
-[./Marketplace-contract-call-lot-offer]
+[Marketplace contract call lot offer](./Marketplace-contract-call-lot-offer)
 
 ### Lot list
 
-[./Marketplace-contract-view-lot-list]
+[Marketplace contract view lot list](./Marketplace-contract-view-lot-list)
 
 ### Lot list offering by
 
