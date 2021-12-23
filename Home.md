@@ -13,7 +13,7 @@ This project brings more flexibility to the auction process.
 
 ### Key features
 
-- Custom bid amount: no fixed bid step, bidder can pay whatever amount they want.
+- Custom bid amount: no fixed bid step, bidder can place arbitrary high bid right from the start.
 - Adjustable duration: after auction time ends, either lot is sold, or returned back to owner.
 - Lot withdrawal: lot can be withdrawn from auction if there were no bids yet.
 - Reserve price: minimum amount for the bid
