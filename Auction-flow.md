@@ -1,5 +1,3 @@
-This document describes lifecycle of a lot in NameHub auction.
-
 ## Glossary
 
 - Lot - an account that is being offered at an auction
