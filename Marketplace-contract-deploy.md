@@ -6,7 +6,7 @@ Test:
 
 $ ./test.sh
 
-Then deploy with desired tokenomics parameters, find more about them in [Tokenomics](./Tokenomics)
+Then deploy with desired commission parameters, find more about them in [[Money flow]]
 ```
 % near deploy --wasmFile res/marketplace.wasm --accountId dev_alex_name_hub.testnet --initFunction new --initArgs '
 {
