@@ -1,5 +1,3 @@
-markdown: kramdown
-
 NameHub is a smart contract and application allowing users to safely sell and buy near accounts (and more importantly their respective domain names).
 
 ### Auction flow
