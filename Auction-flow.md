@@ -52,7 +52,7 @@ Another thing to note is that the contract has some value by itself, besides the
 
 The seller might reconsider selling the account after the offer had been placed. If no bid has been placed yet, In this case seller withdraws lot and then claims it back.
 
-## Money flow
+## Money flow (without commissions)
 
 Marketplace tracks internal balances of each profile. It is done to simplify code and cut down gas fees by chunking withdrawal transactions.
 Any profile can withdraw all available balance at any moment.
