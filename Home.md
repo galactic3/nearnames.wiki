@@ -1,8 +1,11 @@
+markdown: kramdown
+
 NameHub is a smart contract and application allowing users to safely sell and buy near accounts (and more importantly their respective domain names).
 
 ### Auction flow
 
 ![Auction flow success](images/auction_flow_success.png)
+[Zoom In](images/auction_flow_success.png){:target="_blank"}
 <a href="images/auction_flow_success.png" target="_blank">Zoom In</a>
 
 The sale process is an auction, the account offering the highest price wins. Read more in [Auction Flow](./Auction-flow)
