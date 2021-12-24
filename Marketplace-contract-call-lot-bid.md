@@ -7,12 +7,12 @@ Params:
 Example:
 
 ```
-near call --accountId carol_z.testnet dev_alex_name_hub.testnet lot_bid --deposit 1.2 '
+near call --accountId carol_z.testnet dev_alex_nearnames.testnet lot_bid --deposit 1.2 '
 {
   "lot_id": "alice_lot.testnet"
 }
 '
-Scheduling a call: dev_alex_name_hub.testnet.lot_bid({"lot_id":"alice_lot.testnet"}) with attached 1.2 NEAR
+Scheduling a call: dev_alex_nearnames.testnet.lot_bid({"lot_id":"alice_lot.testnet"}) with attached 1.2 NEAR
 Doing account.functionCall()
 Transaction Id Cm3iRKQbreono12NeToZRrFZeSXoP9h5QFYwiyGQSYF8
 To see the transaction in the transaction explorer, please open this url in your browser

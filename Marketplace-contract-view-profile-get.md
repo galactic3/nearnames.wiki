@@ -8,8 +8,8 @@ Params:
 Example:
 
 ```
-% near view dev_alex_name_hub.testnet profile_get '{ "profile_id": "bob_z.testnet" }'
-View call: dev_alex_name_hub.testnet.profile_get({ "profile_id": "bob_z.testnet" })
+% near view dev_alex_nearnames.testnet profile_get '{ "profile_id": "bob_z.testnet" }'
+View call: dev_alex_nearnames.testnet.profile_get({ "profile_id": "bob_z.testnet" })
 {
   profile_id: 'bob_z.testnet',
   rewards_available: '3600000000000000000000000',

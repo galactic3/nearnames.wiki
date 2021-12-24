@@ -7,10 +7,10 @@ Build, deploy and init can be found in [Marketplace contract deploy](./Marketpla
 ### Glossary
 
 Roles of accounts in this example:
-- marketplace account - test_name_hub.testnet
-- lot - account being sold at auction - alice.test_name_hub.testnet
-- seller - receiver of rewards paid by bidders - bob.test_name_hub.testnet
-- bidder - anyone who places the bid on the lot - carol.test_name_hub.testnet
+- marketplace account - test_nearnames.testnet
+- lot - account being sold at auction - alice.test_nearnames.testnet
+- seller - receiver of rewards paid by bidders - bob.test_nearnames.testnet
+- bidder - anyone who places the bid on the lot - carol.test_nearnames.testnet
 - buyer - bidder that made the last bid and wins the auction
 - claimer - account that gains access to lot account
 

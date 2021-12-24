@@ -7,8 +7,8 @@ Params:
 Example:
 
 ```
-% near view dev_alex_name_hub.testnet lot_bid_list '{"lot_id": "alice_lot.testnet"}'
-View call: dev_alex_name_hub.testnet.lot_bid_list({"lot_id": "alice_lot.testnet"})
+% near view dev_alex_nearnames.testnet lot_bid_list '{"lot_id": "alice_lot.testnet"}'
+View call: dev_alex_nearnames.testnet.lot_bid_list({"lot_id": "alice_lot.testnet"})
 [
   {
     bidder_id: 'carol_z.testnet',

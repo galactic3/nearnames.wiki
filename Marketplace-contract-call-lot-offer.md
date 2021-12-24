@@ -8,7 +8,7 @@ Parameters:
 - duration - duration of the auction in nanoseconds
 
 ```
-near call --accountId alice_lot.testnet dev_alex_name_hub.testnet lot_offer '
+near call --accountId alice_lot.testnet dev_alex_nearnames.testnet lot_offer '
 {
   "seller_id":"bob_z.testnet", 
   "reserve_price": "500000000000000000000000", 
@@ -16,7 +16,7 @@ near call --accountId alice_lot.testnet dev_alex_name_hub.testnet lot_offer '
   "duration": "1000000000000000"
 }
 '
-Scheduling a call: dev_alex_name_hub.testnet.lot_offer({"seller_id":"bob_z.testnet", "reserve_price": "500000000000000000000000", "buy_now_price": "4000000000000000000000000", "duration": "1000000000000000"})
+Scheduling a call: dev_alex_nearnames.testnet.lot_offer({"seller_id":"bob_z.testnet", "reserve_price": "500000000000000000000000", "buy_now_price": "4000000000000000000000000", "duration": "1000000000000000"})
 Doing account.functionCall()
 Transaction Id BpYzTqZRSd819tCZwV5kdi7gRW9xhSbqYhQRWJMLjg9q
 To see the transaction in the transaction explorer, please open this url in your browser

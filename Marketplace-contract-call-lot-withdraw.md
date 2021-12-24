@@ -10,8 +10,8 @@ Params:
 Example:
 
 ```
-near call --accountId bob_z.testnet dev_alex_name_hub.testnet lot_withdraw '{"lot_id":"alice_lot.testnet"}'
-Scheduling a call: dev_alex_name_hub.testnet.lot_withdraw({"lot_id":"alice_lot.testnet"})
+near call --accountId bob_z.testnet dev_alex_nearnames.testnet lot_withdraw '{"lot_id":"alice_lot.testnet"}'
+Scheduling a call: dev_alex_nearnames.testnet.lot_withdraw({"lot_id":"alice_lot.testnet"})
 Doing account.functionCall()
 Transaction Id H27EdPFm9jyZrYKr8q8pXqVSVLLMoNESsPirBDaAH9jy
 To see the transaction in the transaction explorer, please open this url in your browser
@@ -21,8 +21,8 @@ true
 
 Checking state:
 ```
-% near view dev_alex_name_hub.testnet lot_list '{}'
-View call: dev_alex_name_hub.testnet.lot_list({})
+% near view dev_alex_nearnames.testnet lot_list '{}'
+View call: dev_alex_nearnames.testnet.lot_list({})
 [
   {
     lot_id: 'alice_lot.testnet',
@@ -46,8 +46,8 @@ Then account is being claimed, no rewards given to seller, because no bids.
 Checking rewards:
 
 ```
-near view dev_alex_name_hub.testnet profile_get '{ "profile_id": "bob_z.testnet" }'
-View call: dev_alex_name_hub.testnet.profile_get({ "profile_id": "bob_z.testnet" })
+near view dev_alex_nearnames.testnet profile_get '{ "profile_id": "bob_z.testnet" }'
+View call: dev_alex_nearnames.testnet.profile_get({ "profile_id": "bob_z.testnet" })
 {
   profile_id: 'bob_z.testnet',
   rewards_available: '3600000000000000000000000',

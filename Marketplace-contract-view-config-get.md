@@ -6,8 +6,8 @@ Params: NONE
 Example:
 
 ```
-% near view dev_alex_name_hub.testnet config_get '{}'
-View call: dev_alex_name_hub.testnet.config_get({})
+% near view dev_alex_nearnames.testnet config_get '{}'
+View call: dev_alex_nearnames.testnet.config_get({})
 {
   seller_rewards_commission: { num: 1, denom: 10 },
   bid_step: { num: 1, denom: 5 },

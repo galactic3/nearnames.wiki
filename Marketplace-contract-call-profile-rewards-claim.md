@@ -19,8 +19,8 @@ Account bob_z.testnet
   formattedAmount: '202.0868924912191289'
 }
 
-% near call dev_alex_name_hub.testnet profile_rewards_claim '{}' --accountId bob_z.testnet
-Scheduling a call: dev_alex_name_hub.testnet.profile_rewards_claim({})
+% near call dev_alex_nearnames.testnet profile_rewards_claim '{}' --accountId bob_z.testnet
+Scheduling a call: dev_alex_nearnames.testnet.profile_rewards_claim({})
 Doing account.functionCall()
 Transaction Id GTjmZ7qCHbL6R9t7e9QnMHLdm27ZM8QkpTP69nvcVBwo
 To see the transaction in the transaction explorer, please open this url in your browser

@@ -6,8 +6,8 @@ Params: NONE, view method
 Example:
 
 ```
-% near view dev_alex_name_hub.testnet lot_list '{}'
-View call: dev_alex_name_hub.testnet.lot_list({})
+% near view dev_alex_nearnames.testnet lot_list '{}'
+View call: dev_alex_nearnames.testnet.lot_list({})
 [
   {
     lot_id: 'alice_lot.testnet',
