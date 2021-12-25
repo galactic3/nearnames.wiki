@@ -3,12 +3,20 @@ List lots that specified account was bidding on (regardless if it was the last b
 Params:
 - caller: NONE, view method
 - profile_id: profile that is bidding on the lots to be shown
+- limit, optional, for pagination
+- offset, optional, for pagination
 
 Example:
 
 ```
-near view dev_alex_nearnames.testnet lot_list_bidding_by '{"profile_id":"carol_z.testnet"}'
-View call: dev_alex_nearnames.testnet.lot_list_bidding_by({"profile_id":"carol_z.testnet"})
+near view dev_alex_nearnames.testnet lot_list_bidding_by '
+{
+  "profile_id": "carol_z.testnet",
+  "limit": 10,
+  "offset": 100,
+}
+'
+View call: dev_alex_nearnames.testnet.lot_list_bidding_by({"profile_id":"carol_z.testnet","limit":10,"offset":100})
 [
   {
     lot_id: 'alice_lot.testnet',
