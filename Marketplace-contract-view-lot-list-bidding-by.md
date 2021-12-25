@@ -9,28 +9,22 @@ Params:
 Example:
 
 ```
-near view dev_alex_nearnames.testnet lot_list_bidding_by '
-{
-  "profile_id": "carol_z.testnet",
-  "limit": 10,
-  "offset": 100,
-}
-'
-View call: dev_alex_nearnames.testnet.lot_list_bidding_by({"profile_id":"carol_z.testnet","limit":10,"offset":100})
+near view rc0_nearnames.testnet lot_list_bidding_by '{"profile_id": "dan_z.testnet", "limit": 10, "offset": 0}'
+View call: rc0_nearnames.testnet.lot_list_bidding_by({"profile_id": "dan_z.testnet", "limit": 10, "offset": 0})
 [
   {
-    lot_id: 'alice_lot.testnet',
-    seller_id: 'bob_z.testnet',
-    last_bidder_id: 'carol_z.testnet',
-    reserve_price: '500000000000000000000000',
-    buy_now_price: '4000000000000000000000000',
-    start_timestamp: '1640202073078156735',
-    finish_timestamp: '1641202073078156735',
-    last_bid_amount: '1200000000000000000000000',
-    next_bid_amount: '1440000000000000000000000',
-    is_active: true,
+    lot_id: 'lot_31.testnet',
+    seller_id: 'vinch.testnet',
+    last_bidder_id: 'dan_z.testnet',
+    reserve_price: '1500000000000000000000000',
+    buy_now_price: '5000000000000000000000000',
+    start_timestamp: '1640380413090194510',
+    finish_timestamp: '1640384013090194510',
+    last_bid_amount: '2160000000000000000000000',
+    next_bid_amount: null,
+    is_active: false,
     is_withdrawn: false,
-    status: 'OnSale'
+    status: 'SaleSuccess'
   }
 ]
 ```
