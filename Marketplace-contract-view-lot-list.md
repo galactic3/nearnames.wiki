@@ -1,12 +1,14 @@
 List all lots
-TODO: implement pagination
 
-Params: NONE, view method
+Caler: NONE, view method
+Params: 
+- limit, optional, for pagination
+- offset, optional, for pagination
 
 Example:
 
 ```
-% near view dev_alex_nearnames.testnet lot_list '{}'
+% near view dev_alex_nearnames.testnet lot_list '{"limit": 10, "offset": 100}'
 View call: dev_alex_nearnames.testnet.lot_list({})
 [
   {
