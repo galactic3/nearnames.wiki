@@ -21,3 +21,5 @@ To see the transaction in the transaction explorer, please open this url in your
 https://explorer.testnet.near.org/transactions/Br3uXoYyfBu2LwSyAzBpzPR5fiRAhQf4tWsdKYdRjN6T
 Done deploying and initializing dev_alex_nearnames.testnet
 ```
+
+Then go on and offer lot via [[Marketplace contract call lot offer]]
