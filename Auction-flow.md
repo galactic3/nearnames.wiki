@@ -33,16 +33,18 @@ Auction winner is:
 
 ## Transfer of control
 
-To ensure that buyer will receive control over the account after the sale, we require lot account to give control over itself to the marketplace contract. Steps:
-- User grants full access to UI by adding new key
-- UI deploys lock contract to lot account
-- UI configures marketplace account as owner
-- UI calls lot_offer, lot is on sale but not configured correctly yet
-- UI removes all access keys from the account
-- UI removes the last, new full access key
-- Lot is now configured correctly, lot is marked as safe to bid on
-- Auction finishes, winner calls "claim" providing new access key
-- Marketplace adds winner's key to the account
+To ensure that buyer will receive control over the account after the sale, we require lot account to give control over itself to the marketplace contract. After full access is given, UI:
+- deploys lock contract to lot account
+- configures marketplace account as owner
+- calls lot_offer to put account on sale
+- removes all access keys from the account
+After that moment, lot can be only unlocked by call from marketplace account.
+
+After that the lot is safe to bid, profiles place bids, winner is determined. After that:
+- winner calls "claim" marketplace method providing new access key
+- Marketplace adds winner's key to the account, now winner has full access over the lot
+
+Read more
 
 ## Safety checks
 
