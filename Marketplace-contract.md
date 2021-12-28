@@ -1,6 +1,5 @@
 ## Preparations
 
-Build, deploy and init can be found in [Marketplace contract deploy](./Marketplace-contract-deploy)
 
 ## Lot lifecycle
 
@@ -62,6 +61,7 @@ Auction ends by reaching any of the following conditions:
 
 ## API
 
+- [call contract deploy](./Marketplace-contract-deploy)
 - [call lot offer](./Marketplace-contract-call-lot-offer)
 - [view lot list](./Marketplace-contract-view-lot-list)
 - [view lot list offering by](./Marketplace-contract-view-lot-list-offering-by)
