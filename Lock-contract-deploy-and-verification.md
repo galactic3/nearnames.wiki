@@ -45,6 +45,10 @@ View call: alice.test_nearnames.testnet.get_owner({})
 'test_nearnames.testnet'
 ```
 
+## Offer lot
+
+Call marketplace lot_offer method to put the lot on sale. See [[Marketplace contract call lot offer]].
+
 ## Remove all access keys
 
 ```
