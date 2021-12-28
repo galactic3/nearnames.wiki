@@ -1,4 +1,12 @@
+# WARNING
+
+**This contract method DOESN'T check if the lot is safe to bid on.
+UI app implements off-blockchain checks to ensure bid safety, see [[Auction-flow#checking-bid-safety]]
+Use at your own risk.**
+
 Registers a bid in marketplace for specific lot
+
+
 Params:
 - caller: bidder account
 - lot_id: lot account name
