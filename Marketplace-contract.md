@@ -1,6 +1,3 @@
-## Preparations
-
-
 ## Lot lifecycle
 
 ### Glossary
