@@ -44,7 +44,7 @@ After that the lot is safe to bid, profiles place bids, winner is determined. Af
 - winner calls "claim" marketplace method providing new access key
 - Marketplace adds winner's key to the account, now winner has full access over the lot
 
-Read more
+Read more on lock contract in [[Lock contract deploy and verification]]
 
 ## Safety checks
 
