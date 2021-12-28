@@ -31,13 +31,23 @@ Auction winner is:
 - There is no winner in case there were no bets at the the moment of auction end.
   In this case seller can claim back the lot and put it on auction again.
 
-## Control transfer
+## Transfer of control
 
-To ensure that buyer will receive control of the account after the sale, we require lot account transfer control over it to the marketplace contract. This is done by deploying special "escrow" contract and removing all access keys. After the winner is determined, marketplace contract adds public key provided by buyer to the lot account.
+To ensure that buyer will receive control over the account after the sale, we require lot account to give control over itself to the marketplace contract. Steps:
+- User grants full access to UI by adding new key
+- UI deploys lock contract to lot account
+- UI configures marketplace account as owner
+- UI calls lot_offer, lot is on sale but not configured correctly yet
+- UI removes all access keys from the account
+- UI removes the last, new full access key
+- Lot is now configured correctly, lot is marked as safe to bid on
+- Auction finishes, winner calls "claim" providing new access key
+- Marketplace adds winner's key to the account
 
 ## Safety checks
 
 To make sure that account is safe to bid/buy, several checks have to be performed:
+
 - lot has deployed escrow contract
 - escrow contract is activated with owner equal to marketplace contract
 - there are no access keys for the lot account
