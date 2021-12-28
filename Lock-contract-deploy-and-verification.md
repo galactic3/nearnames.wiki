@@ -28,8 +28,8 @@ Account alice.test_nearnames.testnet
 
 Initialize lock contract with owner_id equal to marketplace account:
 ```
-$ near call alice.test_nearnames.testnet lock '{"owner_id":"test_nearnames.testnet"}' --accountId alice.test_nearnames.testnet
-Scheduling a call: alice.test_nearnames.testnet.lock({"owner_id":"test_nearnames.testnet"})
+$ near call alice.test_nearnames.testnet lock '{"owner_id":"MARKTEPLACE ACCOUNT PLACEHOLDER.testnet"}' --accountId alice.test_nearnames.testnet
+Scheduling a call: alice.test_nearnames.testnet.lock({"owner_id":"MARKTEPLACE ACCOUNT PLACEHOLDER.testnet"})
 Doing account.functionCall()
 Transaction Id E5Jv7WHWbTysLtnvX41PsouwRmeeetLFwqtG9wwC87vM
 To see the transaction in the transaction explorer, please open this url in your browser
