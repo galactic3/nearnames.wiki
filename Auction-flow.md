@@ -46,7 +46,7 @@ After that the lot is safe to bid, profiles place bids, winner is determined. Af
 
 Read more on lock contract in [[Lock contract deploy and verification]]
 
-## Safety checks
+## Checking bid safety
 
 To make sure that account is safe to bid/buy, several checks have to be performed:
 
