@@ -8,18 +8,20 @@ Parameters:
 - duration - duration of the auction in nanoseconds
 
 ```
-near call --accountId alice_lot.testnet dev_alex_nearnames.testnet lot_offer '
+% near call --accountId alice_lot.testnet dev_alex_nearnames.testnet lot_offer '
 {
   "seller_id":"bob_z.testnet", 
   "reserve_price": "500000000000000000000000", 
   "buy_now_price": "4000000000000000000000000", 
-  "duration": "1000000000000000"
+  "finish_timestamp": "1641556757000000000"
 }
 '
-Scheduling a call: dev_alex_nearnames.testnet.lot_offer({"seller_id":"bob_z.testnet", "reserve_price": "500000000000000000000000", "buy_now_price": "4000000000000000000000000", "duration": "1000000000000000"})
+Scheduling a call: dev_alex_nearnames.testnet.lot_offer({"seller_id":"bob_z.testnet", "reserve_price": "500000000000000000000000", "buy_now_price": "4000000000000000000000000", "finish_timestamp": "1641556757000000000"})
 Doing account.functionCall()
-Transaction Id BpYzTqZRSd819tCZwV5kdi7gRW9xhSbqYhQRWJMLjg9q
+Transaction Id Dwm3A5i9u3JEbwiSbrVcWHCjRoxFdYtYUUV6sP1LegWa
 To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/BpYzTqZRSd819tCZwV5kdi7gRW9xhSbqYhQRWJMLjg9q
+https://explorer.testnet.near.org/transactions/Dwm3A5i9u3JEbwiSbrVcWHCjRoxFdYtYUUV6sP1LegWa
 true
 ```
+
+Then check that lot is on sale via [[Marketplace contract view lot list]]
