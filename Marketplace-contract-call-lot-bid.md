@@ -1,8 +1,10 @@
 # WARNING
 
-**This contract method DOESN'T check if the lot is safe to bid on.
-UI app implements off-blockchain checks to ensure bid safety, see [[Auction-flow#checking-bid-safety]]
+**:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: 
+This contract method DOESN'T check if the lot is safe to bid on.
+UI app implements off-blockchain checks to ensure bid safety, see [[Auction-flow#checking-bid-safety]].
 Use at your own risk.**
+
 
 Registers a bid in marketplace for specific lot
 
