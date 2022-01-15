@@ -12,7 +12,9 @@ Registers a bid in marketplace for specific lot
 Params:
 - caller: bidder account, any account except lot, seller
 - lot_id: lot account name
-- deposit: amount of the bid, amount higher than buy_now price is not accepted
+- deposit: amount of the bid, must be:
+  + >= next_bid_price from lot_list view method
+  + <= buy_now_price from lot_list view method
 
 Example:
 
