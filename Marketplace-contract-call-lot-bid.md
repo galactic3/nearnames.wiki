@@ -10,9 +10,9 @@ Registers a bid in marketplace for specific lot
 
 
 Params:
-- caller: bidder account
+- caller: bidder account, any account except lot, seller
 - lot_id: lot account name
-- deposit: amount of the bid
+- deposit: amount of the bid, amount higher than buy_now price is not accepted
 
 Example:
 
