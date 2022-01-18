@@ -69,3 +69,4 @@ Auction ends by reaching any of the following conditions:
 - [call profile rewards claim](./Marketplace-contract-call-profile-rewards-claim)
 - [call lot withdraw](./Marketplace-contract-call-lot-withdraw)
 - [view lot bid list](./Marketplace-contract-view-lot-bid-list)
+- [view config get](./Marketplace-contract-view-config-get)
