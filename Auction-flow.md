@@ -54,7 +54,7 @@ To make sure that account is safe to bid/buy, several checks have to be performe
 - escrow contract is activated with owner equal to marketplace contract
 - there are no access keys for the lot account
 
-See exact steps in [[Marketplace contract call lot_offer and lock deploy#Checing Configuration]]
+See exact steps in [[Marketplace contract call lot_offer and lock deploy#Checking configuration]]
 
 There is currently NO way to list account keys by marketplace contract. To make sure that no-one but marketplace account has control over the lot, there are serveral checks done by the frontend application. Frontend app allows user to place a bid on the lot if and only if the lot is configured correctly, i.e. marketplace account is the only contract that has control over the lot. Other checks can be potentially done from the marketplace contract, but it's more reasonable to perform all checks together on frontend side.
 
