@@ -86,7 +86,7 @@ Account alice.test_nearnames.testnet
   ...
 }
 ```
-Code hash must correspond to one of the files in this [dir](https://github.com/galactic3/nearnames/tree/master/lock_unlock_account_contract/res)
+Code hash must correspond to one of the files in this [dir](https://github.com/galactic3/nearnames/tree/master/lock_unlock_account_contract/res), hashes and corresponding sources can be found in the [list](https://github.com/galactic3/nearnames/blob/master/lock_unlock_account_contract/HASHES.md)
 
 Check owner:
 ```
