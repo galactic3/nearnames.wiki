@@ -12,7 +12,7 @@ Roles of accounts in this example:
 
 ### Main Flow
 - alice calls marketplace lot_offer method
-- alice deploys escrow contract, removes all access keys
+- alice deploys and initializes lock contract, removes all access keys
 - carol views marketplace lot_list method, sees alice account
 - carol ensures that alice is safe to buy account
 - carol calls marketplace lot_bid method
