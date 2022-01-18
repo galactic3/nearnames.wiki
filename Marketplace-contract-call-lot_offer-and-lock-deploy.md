@@ -10,6 +10,8 @@ Lot offer steps:
 
 ## Deploy lock contract
 
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: This step overwrites contract previously deployed to this account. If your account uses 2FA (multisig) - create full access key first and then perform actions using full access key. If you deploy new code without creating full access key **YOU WILL LOSE ACCESS TO YOUR ACCOUNT**.
+
 ```
 near deploy --wasmFile ../lock_unlock_account_contract/res/lock_unlock_account_v1.wasm --accountId alice_lot.testnet
 This account already has a deployed contract [ DKUq738xnns9pKjpv9GifM68UoFSmfnBYNp3hsfkkUFa ]. Do you want to proceed? (y/n) y
@@ -21,7 +23,8 @@ Done deploying to alice_lot.testnet
 ```
 
 ## Initialize lock contract
-:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: Make sure you specify correct marketplace account. O**THERWISE YOU WILL LOSE ACCESS TO YOUR ACCOUNT!**
+
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: Make sure you specify correct marketplace account. **OTHERWISE YOU WILL LOSE ACCESS TO YOUR ACCOUNT!**
 
 Initialize lock contract with owner_id equal to marketplace account:
 ```
