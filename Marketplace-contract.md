@@ -31,7 +31,7 @@ Roles of accounts in this example:
 - __*bob reconsiders, doesn't want to sell account anymore*__
 - bob calls marketplace lot_withdraw method, noone can make bids after that
 - bob calls marketplace lot_claim method to gain access to the account
-- bob gets no rewards, since there were no bets
+- bob gets no rewards, since there were no bids
 
 ![Auction flow success](images/auction_flow_withdraw.png)
 
