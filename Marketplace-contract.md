@@ -54,7 +54,7 @@ Auction ends by reaching any of the following conditions:
 
 ## Lock contract deploy and verification
 
-[Lock contract deploy and verification](./Lock-contract-deploy-and-verification)
+[[Marketplace contract call lot_offer and lock deploy#Checking configuration]]
 
 ## API
 
