@@ -39,6 +39,8 @@ https://explorer.testnet.near.org/transactions/Fjyz4nFpZjcHT68jfjnQ1xNfWPYJGGpr9
 
 ## Offer lot
 
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: Make sure you specify account you have access to as a seller. Otherwise **YOU WILL LOSE ACCESS TO YOUR ACCOUNT AND REWARDS PAID FOR LOT**.
+
 Call marketplace lot_offer method to put the lot on sale.
 
 Places lot account to the auction
