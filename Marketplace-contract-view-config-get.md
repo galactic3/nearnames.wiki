@@ -1,7 +1,7 @@
 Show marketplace config values that were set during contract initialization, see [[Marketplace contract deploy]]
 
-Caller: NONE, it's a view method
-Params: NONE
+Params:
+- Caller: NONE, it's a view method
 
 Example:
 
