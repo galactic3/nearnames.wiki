@@ -59,7 +59,7 @@ Auction ends by reaching any of the following conditions:
 ## API
 
 - [call contract deploy](./Marketplace-contract-deploy)
-- [call lot offer](./Marketplace-contract-call-lot-offer)
+- [call lot offer](./Marketplace-contract-call-lot-offer-and-lock-deploy)
 - [view lot list](./Marketplace-contract-view-lot-list)
 - [view lot list offering by](./Marketplace-contract-view-lot-list-offering-by)
 - [view lot list bidding by](./Marketplace-contract-view-lot-list-bidding-by)
