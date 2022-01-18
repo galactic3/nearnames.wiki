@@ -11,24 +11,26 @@ Lot offer steps:
 ## Deploy lock contract
 
 ```
-$ near deploy --wasmFile ../lock_unlock_account_contract/res/lock_unlock_account.wasm --accountId alice.test_nearnames.testnet
-Starting deployment. Account id: alice.test_nearnames.testnet, node: https://rpc.testnet.near.org, helper: https://helper.testnet.near.org, file: ../lock_unlock_account_contract/res/lock_unlock_account.wasm
-Transaction Id FUiZZWxXh3NqKsQsvbcMoaU9gU95R3T3ga4AFLtsYddP
+near deploy --wasmFile ../lock_unlock_account_contract/res/lock_unlock_account_v1.wasm --accountId alice_lot.testnet
+This account already has a deployed contract [ DKUq738xnns9pKjpv9GifM68UoFSmfnBYNp3hsfkkUFa ]. Do you want to proceed? (y/n) y
+Starting deployment. Account id: alice_lot.testnet, node: https://rpc.testnet.near.org, helper: https://helper.testnet.near.org, file: ../lock_unlock_account_contract/res/lock_unlock_account_v1.wasm
+Transaction Id Bqzu3siq5zNcUruioJhwi6md267K3gCgPk45KdFY2Eez
 To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/FUiZZWxXh3NqKsQsvbcMoaU9gU95R3T3ga4AFLtsYddP
-Done deploying to alice.test_nearnames.testnet
+https://explorer.testnet.near.org/transactions/Bqzu3siq5zNcUruioJhwi6md267K3gCgPk45KdFY2Eez
+Done deploying to alice_lot.testnet
 ```
 
 ## Initialize lock contract
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: Make sure you specify correct marketplace account. O**THERWISE YOU WILL LOSE ACCESS TO YOUR ACCOUNT!**
 
 Initialize lock contract with owner_id equal to marketplace account:
 ```
-$ near call alice.test_nearnames.testnet lock '{"owner_id":"MARKTEPLACE ACCOUNT PLACEHOLDER.testnet"}' --accountId alice.test_nearnames.testnet
-Scheduling a call: alice.test_nearnames.testnet.lock({"owner_id":"MARKTEPLACE ACCOUNT PLACEHOLDER.testnet"})
+$ near call --accountId alice_lot.testnet alice_lot.testnet lock '{"owner_id":"MARKETPLACE ACCOUNT PLACEHOLDER.testnet"}'
+Scheduling a call: alice_lot.testnet.lock({"owner_id":"dev-1642531097269-52746549130875"})
 Doing account.functionCall()
-Transaction Id E5Jv7WHWbTysLtnvX41PsouwRmeeetLFwqtG9wwC87vM
+Transaction Id Fjyz4nFpZjcHT68jfjnQ1xNfWPYJGGpr9CD82qUTHC5v
 To see the transaction in the transaction explorer, please open this url in your browser
-https://explorer.testnet.near.org/transactions/E5Jv7WHWbTysLtnvX41PsouwRmeeetLFwqtG9wwC87vM
+https://explorer.testnet.near.org/transactions/Fjyz4nFpZjcHT68jfjnQ1xNfWPYJGGpr9CD82qUTHC5v
 ''
 ```
 
@@ -46,7 +48,7 @@ Parameters:
 - duration - duration of the auction in nanoseconds
 
 ```
-% near call --accountId alice_lot.testnet $CONTRACT_NAME lot_offer '
+% near call --accountId alice_lot.testnet "MARKETPLACE ACCOUNT PLACEHOLDER.testnet" lot_offer '
 {
   "seller_id":"bob_z.testnet", 
   "reserve_price": "600000000000000000000000", 
@@ -63,21 +65,28 @@ true
 
 ## Remove all access keys
 
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: After this action you will lose control over lot, and only marketplace account (specified as owner during lock contract initialization) will be able to add keys to the account.
+
 ```
 $ near delete-key alice.test0_nearnames.testnet 'ed25519:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'
 ...
 ```
+
+# Checking configuration
+
+To check that account is save to bid on auction:
 
 Check code hash
 ```
 Account alice.test_nearnames.testnet
 {
   ...
-  code_hash: 'DKUq738xnns9pKjpv9GifM68UoFSmfnBYNp3hsfkkUFa',
-  storage_usage: 158973,
+  code_hash: 'CNsF8T5rXcnexk5Ac9Roy6mejRbV7XBQvuXdA2FqnkHj',
+  storage_usage: 52017,
   ...
 }
 ```
+Code hash must correspond to one of the files in this [dir](https://github.com/galactic3/nearnames/tree/master/lock_unlock_account_contract/res)
 
 Check owner:
 ```
@@ -86,6 +95,7 @@ Check owner:
 View call: alice.test_nearnames.testnet.get_owner({})
 'test_nearnames.testnet'
 ```
+Owner name must be equal to marketplace contract.
 
 Checking access keys:
 ```
@@ -94,5 +104,6 @@ Keys for account alice.test_nearnames.testnet
 [
 ]
 ```
+Must be empty.
 
 Check that lot is on sale via [[Marketplace contract view lot list]]
