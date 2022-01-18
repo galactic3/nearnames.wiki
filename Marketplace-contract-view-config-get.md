@@ -15,4 +15,4 @@ View call: dev_alex_nearnames.testnet.config_get({})
 }
 ```
 
-See 
+See [[Money Flow]] for meanings of parameters.
