@@ -1,6 +1,4 @@
-Marketplace contract takes fixed percentage commission from money paid to the seller.
-Those money are used to reward bidders for participation and pay for contract storage.
-Let's review money flow with zero commissions first.
+:triangular_flag_on_post: :triangular_flag_on_post: :triangular_flag_on_post: - Marketplace contract takes 10% commission from all rewards transferred to the seller. Read more in [[Money Flow#Commissions]]
 
 # Without commissions
 
@@ -66,6 +64,11 @@ See [[Marketplace contract]] for technical contract overview.
 
 # Commissions
 
+Marketplace contract takes fixed percentage commission from all money transferred to the seller.
+The commission is used to pay for storage used for contract operation
+and reward bidders for participation (those whose-bids were outbid)
+This commission is used **EXCLUSIVELY** for contract sustainability, the creators **DON'T** take any profit from this commission.
+
 Contract configurable commission parameters:
 
 - seller_rewards_commission - commission subtracted from money that are being paid to the seller. Fixed percentage value.
@@ -81,7 +84,7 @@ Example: suppose the following config values
 }
 ```
 
-Let's apply commission to previous example. This time we don't care about whether the balance is internal or external.
+Let's apply this commission to previous example. This time we don't care about whether the balance is internal or external.
 
 Carol pays the first bid: there is no previous bidder, so all commission goes to the marketplace account.
 
