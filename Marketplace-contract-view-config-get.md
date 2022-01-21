@@ -24,4 +24,4 @@ lot_offer_max_duration - max duration allowed for lot offer call
 See [[Money Flow#Commissions]] for meanings of other parameters.
 
 See also:
-- [[Marketplace contract call lot offer and lock deploy]]
+- [[Marketplace contract call lot_offer and lock deploy]]
