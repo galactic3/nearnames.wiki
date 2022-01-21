@@ -6,13 +6,22 @@ Params:
 Example:
 
 ```
-% near view dev_alex_nearnames.testnet config_get '{}'
-View call: dev_alex_nearnames.testnet.config_get({})
+% near view rc1_nearnames.testnet config_get '{}'
+View call: rc1_nearnames.testnet.config_get({})
+
 {
   seller_rewards_commission: { num: 1, denom: 10 },
   bid_step: { num: 1, denom: 5 },
-  prev_bidder_commission_share: { num: 1, denom: 2 }
+  prev_bidder_commission_share: { num: 1, denom: 2 },
+  lot_offer_min_reserve_price: '500000000000000000000000',
+  lot_offer_max_duration: '7776000000000000'
 }
 ```
 
-See [[Money Flow#Commissions]] for meanings of parameters.
+lot_offer_min_reserve_price - minimum allowed reserve price for lot offer call
+lot_offer_max_duration - max duration allowed for lot offer call
+
+See [[Money Flow#Commissions]] for meanings of other parameters.
+
+See also:
+- [[Marketplace contract call lot offer and lock deploy]]
