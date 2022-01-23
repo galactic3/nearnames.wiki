@@ -6,7 +6,7 @@ Parameters:
 - caller - seller account
 - reserve_price - minimal allowed bid amount in yoctoNEAR
 - buy_now price - minimal bid amount that instantly ends the auction
-- duration - duration of the auction in nanoseconds
+- duration - duration of the auction in nanoseconds, starting from now
 Preconditions:
 - No bids on lot were made yet
 
