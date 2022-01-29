@@ -77,10 +77,10 @@ $ near delete-key alice.test0_nearnames.testnet 'ed25519:XXXXXXXXXXXXXXXXXXXXXXX
 ...
 ```
 
-# Lot offer via script
+# Lot offer via scripts
 
-All the steps of this process are implemented in 'contract/scripts/script.js' of this repo.
-Please READ IT first. Then run it via near repl.
+All the steps of this process are implemented in [contract/scripts/script.js](https://github.com/galactic3/nearnames/blob/master/contract/scripts/lot_offer.js).
+Please READ the script first. Then run it via NEAR REPL.
 
 Example usage:
 ```
