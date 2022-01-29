@@ -77,6 +77,16 @@ $ near delete-key alice.test0_nearnames.testnet 'ed25519:XXXXXXXXXXXXXXXXXXXXXXX
 ...
 ```
 
+# Lot offer via script
+
+All the steps of this process are implemented in 'contract/scripts/script.js' of this repo.
+Please READ IT first. Then run it via near repl.
+
+Example usage:
+```
+MARKETPLACE_ACCOUNT=rc1_nearnames.testnet LOT_ACCOUNT=trash034.lotpool.testnet SELLER_ACCOUNT=bob_z.testnet RESERVE_PRICE_NEAR=0.6 BUY_NOW_PRICE_NEAR=0.9 DURATION_DAYS=7 near repl < scripts/lot_offer.js
+```
+
 # Checking configuration
 
 To check that account is save to bid on auction:
